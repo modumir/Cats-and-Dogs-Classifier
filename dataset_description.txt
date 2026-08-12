@@ -1,0 +1,5 @@
+- Images are in rgb.
+- Images are in different aspect ratios and dimensions.
+- Some images have copywrite, this could be used as a shortcut for the model.
+- Hyper-parameter will be the size of the normalisation.
+- nearly equal numbers of breeds within cats and dogs, but 2x more dogs than cats.
